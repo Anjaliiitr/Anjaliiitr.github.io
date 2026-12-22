@@ -44,18 +44,9 @@ background-color: #7a0f65;
             padding: 5px;
         }
 
-        .faculty-member {
-            display: inline-block;
-            width: 400px;
-            margin: 20px;
-            text-align: center;
-        }
+       
 
-        .faculty-member img {
-            width: 74%;
-            height: auto;
-            
-        }
+        
 
         .tab-content {
             display: none;
@@ -65,11 +56,7 @@ background-color: #7a0f65;
             display: block;
         }
 
-        .updates-section {
-            background-color: #e1f7e1;
-            padding: 20px;
-            margin: 20px 0;
-        }
+        
 
 
         footer {
@@ -136,7 +123,46 @@ background-color: #7a0f65;
   from {opacity: .4} 
   to {opacity: 1}
 }
+/* Equal width for all three sections */
+.faculty-info,
+.updates-section {
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+}
 
+/* Profile image and information */
+.faculty-member {
+    width: 90%;
+    margin: 0;
+    text-align: center;
+}
+
+.faculty-member img {
+    max-width: 74%;
+    height: auto;
+}
+
+/* Bio alignment */
+.bio-section {
+height: 480px;
+    padding: 20px;
+
+    text-align: justify;
+}
+
+/* Latest updates */
+.updates-section {
+    height: 580px;
+    padding: 20px;
+    background-color: #e1f7e1;
+margin: 20px 0;
+}
+
+.updates-scroll {
+    height: 490px;
+    overflow-y: auto;
+}
 /* On smaller screens, decrease text size */
 @media only screen and (max-width: 300px) {
   .text {font-size: 11px}
@@ -157,13 +183,14 @@ background-color: #7a0f65;
         <a href="#" onclick="showTab('admin')">Administrative Duty</a>
         <a href="#" onclick="showTab('student')">Students</a>
         <a href="#" onclick="showTab('research')">Research</a> 
+<a href="#" onclick="showTab('events')">Events</a> 
 
     </nav>
 
     <main>
 <center>
-<marquee direction="left" scrollamount="5" width="80%">
-    <font color="red" size="5">
+<marquee direction="left" scrollamount="4" width="80%">
+    <font color="blue" size="5">
         <b>Ph.D. Position Available | Interested Candidates May Contact</b>
     </font>
 </marquee>
@@ -233,8 +260,6 @@ Currently, I am actively involved in sponsored research projects funded by IIIT 
                 Signal Processing and Control, 2026.
             </p>
         </div>
-
-        <hr>
 
         <hr>
 
@@ -390,8 +415,9 @@ Shradha Srivastava</h3>
 <li>Gaikwad, Avinash, and <b>Anjali Gautam</b>. "Segmentation of Hard Exudates And Hemorrhages from Diabetic Retinopathy Images Using Residual U-Net with Squeeze and Excite Blocks." In 2024 IEEE International Conference on Image Processing (ICIP), pp. 3064-3069. IEEE, 2024.</li>
 <li>Basak, Suvramalya, Aditya Vaishy, and <b>Anjali Gautam</b>. "Multi-teacher Importance Preserving Knowledge Distillation for Early Violence Prediction." In International Conference on Pattern Recognition (ICPR), pp. 179-195. Cham: Springer Nature Switzerland, 2024.</li>							
 						</ol>
-<h2>My Research Awards:</h2><br
-									<ul>
+<h2 style= margin-right: 50px;">
+    My Research Awards:
+</h2>									<ul>
 									<li><b> Young Scientist Awards</b> by Uttarakhand State Science & Technology Congress, Uttarakhand State Council for Science And Technology in 2018 for our research work (co-author <a href="https://www.iitr.ac.in/~CSE/Balasubramanian_R_">Prof. R. Balasubramanian Raman </a>) </li>
 									<li>100% CSIR FOREIGN TRAVEL GRANT for our research work in 2016 (co-author Prof. R. Balasubramanian Raman)  </li>
 									<li>GATE qualified</li>
@@ -400,7 +426,7 @@ Shradha Srivastava</h3>
             
         </div>
  <!-- Event Organized -->
- <div id="events" class="tab-content">
+<div id="events" class="tab-content">
 	 <h2>Events Organized</h2>
 
     <div class="event-scroll">
@@ -423,30 +449,19 @@ Shradha Srivastava</h3>
 
         <!-- Event 2 -->
         <div class="event-item">
-            <h3>Research Workshop</h3>
-            <p><b>Date:</b> Add event date</p>
-            <p>
-                Description of the research workshop,
-                its objectives and participants.
-            </p>
-            <img src="images/event2.jpg"
-                 alt="Research Workshop"
-                 class="event-poster">
+            <h3>Other Events</h3>
+            <p>Advances in Deep Architectures
+for Signal, Image & Vision Applications (ADASIVA) 2021, 2022, 2023</p>
+            
         </div>
 
         <hr>
 
         <!-- Event 3 -->
         <div class="event-item">
-            <h3>Faculty Development Programme</h3>
-            <p><b>Date:</b> Add event date</p>
-            <p>
-                Description of the Faculty Development Programme
-                and its academic activities.
-            </p>
-            <img src="images/event3.jpg"
-                 alt="Faculty Development Programme"
-                 class="event-poster">
+            <h3>Conferences</h3>
+            <p>CVMI 2022</p>
+            
         </div>
 
     </div>
