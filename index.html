@@ -168,6 +168,166 @@ margin: 20px 0;
   .text {font-size: 11px}
 }
 
+/* General responsive settings */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+/* Main home section */
+.home-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+}
+
+/* Three home-page columns */
+.faculty-info {
+    flex: 0 0 22%;
+    min-width: 0;
+}
+
+.bio-section {
+    flex: 1 1 48%;
+    min-width: 0;
+}
+
+.updates-section {
+    flex: 0 0 25%;
+    min-width: 0;
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px 20px;
+    padding: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Headings and text */
+h1, h2, h3 {
+    overflow-wrap: break-word;
+}
+
+p, li {
+    overflow-wrap: break-word;
+}
+
+/* Footer */
+footer {
+    position: static;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Tablet and mobile screens */
+@media screen and (max-width: 768px) {
+
+    .home-container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .faculty-info,
+    .bio-section,
+    .updates-section {
+        width: 100%;
+        max-width: 100%;
+        flex: 1 1 100%;
+    }
+
+    nav {
+        gap: 8px 15px;
+        padding: 12px 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    p, li {
+        font-size: 15px;
+    }
+
+    .updates-section {
+        max-height: none;
+        overflow: visible;
+    }
+}
+
+/* Very small mobile screens */
+@media screen and (max-width: 480px) {
+
+    .home-container {
+        padding: 10px;
+    }
+
+    nav {
+        gap: 8px 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    p, li {
+        font-size: 14px;
+    }
+
+    footer {
+        font-size: 13px;
+        padding: 12px 8px;
+    }
+}
+
     </style>
 </head>
 
@@ -220,7 +380,7 @@ Contact: +91 532 292 2535, anjaligautam@iiita.ac.in <br>
                     </div>
                    
                 </div>  
-<div class="faculty-info">
+<div class="bio-section">
 
                     <div class="faculty-member">
                        <h3>Bio</h3> 
@@ -229,7 +389,7 @@ Contact: +91 532 292 2535, anjaligautam@iiita.ac.in <br>
 Prior to joining the Indian Institute of Information Technology (IIIT) Allahabad, I served at DIT University, Dehradun; the University of Petroleum and Energy Studies (UPES), Dehradun; and the Women Institute of Technology, Dehradun, in various academic positions.
 
 Currently, I am actively involved in sponsored research projects funded by IIIT Allahabad and the Council of Science and Technology, Uttar Pradesh (CST-UP). I also successfully completed a research project funded by the Science and Engineering Research Board (SERB) in 2026.
-           Click <a href="/CV (2).pdf">here</a> for my CV .</p>
+           Click <a href="/CV.pdf">here</a> for my CV .</p>
 			    <h3>Research Interest</h3> 
 			    <div class="text-left mx-auto"> 
 <ul>
